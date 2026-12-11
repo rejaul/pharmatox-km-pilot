@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+*.sqlite3
+data/raw/*
+!data/raw/.gitkeep
+data/drugsatfda_pdfs/*
+!data/drugsatfda_pdfs/.gitkeep
+.env
+.DS_Store
+dist/
+build/
+*.egg-info/
+
+# benchmark run artefacts that are regenerated (keep tables/figures under version control explicitly)
+manuscript/results/llm_cache.jsonl
+manuscript/results/embedding_cache.jsonl
+data/processed/pharmtox_corpus_manifest.json
+data/processed/*.db
+manuscript/results/rerun/

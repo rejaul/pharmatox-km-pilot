@@ -1,0 +1,290 @@
+application_number,therapeutic_area,ta_basis_class,brand_name,generic_name,n_quant_sentences,qualifies,selected
+BLA020563,metabolic_endocrine,Insulin Analog [EPC],Insulin Lispro,INSULIN LISPRO,0,False,False
+BLA020986,metabolic_endocrine,Insulin Analog [EPC],NOVOLOG,INSULIN ASPART,0,False,False
+BLA021017,metabolic_endocrine,Insulin Analog [EPC],Humalog Mix75/25; Humalog Mix75/25 KwikPen,INSULIN LISPRO,0,False,False
+BLA021018,metabolic_endocrine,Insulin Analog [EPC],Humalog Mix50/50 KwikPen,INSULIN LISPRO,0,False,False
+BLA021081,metabolic_endocrine,Insulin Analog [EPC],Lantus Solostar; Lantus,INSULIN GLARGINE,6,True,True
+BLA021172,metabolic_endocrine,Insulin Analog [EPC],NOVOLOG MIX 70/30,INSULIN ASPART,0,False,False
+BLA021536,metabolic_endocrine,Insulin Analog [EPC],Levemir,INSULIN DETEMIR,0,False,False
+BLA021629,metabolic_endocrine,Insulin Analog [EPC],Apidra; Apidra SoloStar,INSULIN GLULISINE,0,False,False
+BLA103705,oncology,CD20-directed Cytolytic Antibody [EPC],Rituxan,RITUXIMAB,0,False,False
+BLA103772,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],INFLIXIMAB,INFLIXIMAB,0,False,False
+BLA103795,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],ENBREL,ETANERCEPT,2,True,False
+BLA125104,immunology_inflammation,Integrin Receptor Antagonist [EPC],TYSABRI,NATALIZUMAB,2,True,False
+BLA125160,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],Cimzia,CERTOLIZUMAB PEGOL,1,False,False
+BLA125166,other,Complement Inhibitor [EPC],SOLIRIS,ECULIZUMAB,0,False,False
+BLA125289,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],Simponi,GOLIMUMAB,2,True,True
+BLA125320,other,RANK Ligand Inhibitor [EPC],Prolia,DENOSUMAB,0,False,False
+BLA125326,oncology,CD20-directed Cytolytic Antibody [EPC],KESIMPTA,OFATUMUMAB,0,False,False
+BLA125433,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],SIMPONI ARIA,GOLIMUMAB,2,True,False
+BLA125469,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],TRULICITY,DULAGLUTIDE,13,True,False
+BLA125486,oncology,CD20-directed Cytolytic Antibody [EPC],Gazyva,OBINUTUZUMAB,0,False,False
+BLA125521,immunology_inflammation,Interleukin-17A Antagonist [EPC],TALTZ,IXEKIZUMAB,4,True,False
+BLA125522,metabolic_endocrine,PCSK9 Inhibitor [EPC],REPATHA,EVOLOCUMAB,3,True,True
+BLA125544,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],INFLECTRA,INFLIXIMAB-DYYB,0,False,False
+BLA125559,metabolic_endocrine,PCSK9 Inhibitor [EPC],Praluent,ALIROCUMAB,7,True,False
+BLA203314,metabolic_endocrine,Insulin Analog [EPC],Insulin Degludec,INSULIN DEGLUDEC,0,False,False
+BLA205692,metabolic_endocrine,Insulin Analog [EPC],BASAGLAR KwikPen,INSULIN GLARGINE,6,True,False
+BLA206538,metabolic_endocrine,Insulin Analog [EPC],TOUJEO; TOUJEO Max,INSULIN GLARGINE,6,True,False
+BLA208583,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],Xultophy 100/3.6,INSULIN DEGLUDEC AND LIRAGLUTIDE,7,True,False
+BLA208673,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],Soliqua 100/33,INSULIN GLARGINE AND LIXISENATIDE,4,True,True
+BLA208751,metabolic_endocrine,Insulin Analog [EPC],Fiasp,INSULIN ASPART INJECTION; INSULIN ASPART,0,False,False
+BLA209196,metabolic_endocrine,Insulin Analog [EPC],ADMELOG,INSULIN LISPRO,0,False,False
+BLA761024,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],AMJEVITA,ADALIMUMAB-ATTO,1,False,False
+BLA761037,immunology_inflammation,Interleukin-6 Receptor Antagonist [EPC],KEVZARA,SARILUMAB,1,False,False
+BLA761049,oncology,Programmed Death Ligand-1 Blocker [EPC],BAVENCIO,AVELUMAB,0,False,False
+BLA761053,oncology,CD20-directed Cytolytic Antibody [EPC],OCREVUS,OCRELIZUMAB,0,False,False
+BLA761054,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],Renflexis,INFLIXIMAB,0,False,False
+BLA761055,immunology_inflammation,Interleukin-4 Receptor alpha Antagonist [EPC],Dupixent,DUPILUMAB,1,False,False
+BLA761059,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],HADLIMA,ADALIMUMAB-BWWD,1,False,False
+BLA761061,immunology_inflammation,Interleukin-23 Antagonist [EPC],TREMFYA,GUSELKUMAB,6,True,False
+BLA761064,oncology,CD20-directed Cytolytic Antibody [EPC],Rituxan Hycela,RITUXIMAB AND HYALURONIDASE,0,False,False
+BLA761067,immunology_inflammation,Interleukin-23 Antagonist [EPC],ILUMYA,TILDRAKIZUMAB-ASMN,3,True,True
+BLA761069,oncology,Programmed Death Ligand-1 Blocker [EPC],IMFINZI,DURVALUMAB,1,False,False
+BLA761071,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],Adalimumab,ADALIMUMAB-ADAZ,1,False,False
+BLA761086,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],AVSOLA,INFLIXIMAB-AXXQ,0,False,False
+BLA761088,oncology,CD20-directed Cytolytic Antibody [EPC],Truxima,RITUXIMAB-ABBS,0,False,False
+BLA761103,oncology,CD20-directed Cytolytic Antibody [EPC],Ruxience,RITUXIMAB-PVVR,0,False,False
+BLA761108,other,Complement Inhibitor [EPC],Ultomiris,RAVULIZUMAB,0,False,False
+BLA761109,metabolic_endocrine,Insulin Analog [EPC],LYUMJEV; LYUMJEV KwikPen; LYUMJEV Tempo Pen; LYUMJEV Junior KwikPen,INSULIN LISPRO-AABC,0,False,False
+BLA761140,oncology,CD20-directed Cytolytic Antibody [EPC],Riabni,RITUXIMAB-ARRX,0,False,False
+BLA761188,metabolic_endocrine,Insulin Analog [EPC],INSULIN DILUTING MEDIUM FOR Kirsty; KIRSTY,WATER; INSULIN ASPART-XJHZ,0,False,False
+BLA761201,metabolic_endocrine,Insulin Analog [EPC],Insulin Glargine,INSULIN GLARGINE-YFGN,6,True,False
+BLA761215,metabolic_endocrine,Insulin Analog [EPC],Rezvoglar KwikPen,INSULIN GLARGINE-AGLR,6,True,False
+BLA761216,immunology_inflammation,Tumor Necrosis Factor Blocker [EPC],YUSIMRY,ADALIMUMAB-AQVH,1,False,False
+BLA761238,oncology,CD20-directed Cytolytic Antibody [EPC],BRIUMVI,UBLITUXIMAB,2,True,True
+BLA761275,immunology_inflammation,Interleukin-6 Receptor Antagonist [EPC],TYENNE,TOCILIZUMAB-AAZG,0,False,False
+BLA761279,immunology_inflammation,Interleukin-23 Antagonist [EPC],Omvoh,MIRIKIZUMAB-MRKZ,3,True,True
+BLA761297,oncology,Programmed Death Ligand-1 Blocker [EPC],UNLOXCYT,COSIBELIMAB,0,False,False
+BLA761322,immunology_inflammation,Integrin Receptor Antagonist [EPC],TYRUKO,NATALIZUMAB-SZTN,2,True,False
+BLA761325,metabolic_endocrine,Insulin Analog [EPC],MERILOG,INSULIN ASPART-SZJJ,0,False,False
+BLA761333,other,Complement Inhibitor [EPC],BKEMV,ECULIZUMAB-AEEB,0,False,False
+BLA761338,immunology_inflammation,Interleukin-23 Antagonist [EPC],STEQEYMA,USTEKINUMAB-STBA,2,True,False
+BLA761339,other,Complement Inhibitor [EPC],VEOPOZ,POZELIMAB,2,True,True
+BLA761340,other,Complement Inhibitor [EPC],EPYSQLI,ECULIZUMAB-AAGH,0,False,False
+BLA761343,immunology_inflammation,Interleukin-23 Antagonist [EPC],SELARSDI,USTEKINUMAB-AEKN,2,True,False
+BLA761354,immunology_inflammation,Interleukin-6 Receptor Antagonist [EPC],TOFIDENCE,TOCILIZUMAB,0,False,False
+BLA761362,other,RANK Ligand Inhibitor [EPC],WYOST,DENOSUMAB,0,False,False
+BLA761371,oncology,CD20-directed Cytolytic Antibody [EPC],Ocrevus Zunovo,OCRELIZUMAB AND HYALURONIDASE,0,False,False
+BLA761373,immunology_inflammation,Interleukin-23 Antagonist [EPC],PYZCHIVA,USTEKINUMAB-TTWE,1,False,False
+BLA761379,immunology_inflammation,Interleukin-23 Antagonist [EPC],Otulfi,USTEKINUMAB-AAUZ,2,True,False
+BLA761392,other,RANK Ligand Inhibitor [EPC],OSPOMYV,DENOSUMAB,0,False,False
+BLA761398,other,RANK Ligand Inhibitor [EPC],CONEXXENCE,DENOSUMAB,0,False,False
+BLA761404,other,RANK Ligand Inhibitor [EPC],Denosumab-BMWO,DENOSUMAB-BMWO,0,False,False
+BLA761412,metabolic_endocrine,Insulin Analog [EPC],LANGLARA,INSULIN GLARGINE-ALDY,6,True,False
+BLA761419,immunology_inflammation,Interleukin-23 Antagonist [EPC],Starjemza,USTEKINUMAB-HMNY,2,True,False
+BLA761424,other,RANK Ligand Inhibitor [EPC],JUBEREQ,DENOSUMAB-DESU,0,False,False
+BLA761436,other,RANK Ligand Inhibitor [EPC],AUKELSO,DENOSUMAB-KYQQ,0,False,False
+BLA761439,other,RANK Ligand Inhibitor [EPC],ENOBY,DENOSUMAB-QBDE,0,False,False
+BLA761444,other,RANK Ligand Inhibitor [EPC],BILDYOS,DENOSUMAB,0,False,False
+BLA761449,immunology_inflammation,Interleukin-6 Receptor Antagonist [EPC],TYENNE,TOCILIZUMAB-AAZG,0,False,False
+BLA761456,other,RANK Ligand Inhibitor [EPC],Boncresa,DENOSUMAB-MOBZ,0,False,False
+BLA761457,other,RANK Ligand Inhibitor [EPC],Oziltus,DENOSUMAB-MOBZ,0,False,False
+BLA761497,metabolic_endocrine,Insulin Analog [EPC],Garzulys; Insulin Diluting Medium for Garzulys,INSULIN ASPART-FSAN; WATER INJECTION,0,False,False
+NDA008762,cns,Anti-epileptic Agent [EPC],Phenytoin,PHENYTOIN,0,False,False
+NDA009386,oncology,Alkylating Drug [EPC],MYLERAN,BUSULFAN,0,False,False
+NDA010669,oncology,Alkylating Drug [EPC],LEUKERAN,CHLORAMBUCIL,0,False,False
+NDA017588,oncology,Alkylating Drug [EPC],Lomustine,LOMUSTINE,5,True,False
+NDA018240,cardiovascular,beta-Adrenergic Blocker [EPC],TENORMIN,ATENOLOL,4,True,False
+NDA019758,cns,Atypical Antipsychotic [EPC],Clozaril,CLOZAPINE,0,False,False
+NDA019763,oncology,Alkylating Drug [EPC],IFOSFAMIDE,IFOSFAMIDE,2,True,False
+NDA019766,metabolic_endocrine,HMG-CoA Reductase Inhibitor [EPC],ZOCOR,SIMVASTATIN,12,True,True
+NDA020083,anti_infective,Azole Antifungal [EPC],itraconazole,ITRACONAZOLE,5,True,True
+NDA020090,anti_infective,Azole Antifungal [EPC],Diflucan,FLUCONAZOLE,3,True,False
+NDA020189,cns,Anti-epileptic Agent [EPC],Felbatol,FELBAMATE,0,False,False
+NDA020232,cns,Central Nervous System Stimulant [EPC],"Butalbital, Acetaminophen, Caffeine, and Codeine Phosphate","BUTALBITAL, ACETAMINOPHEN, CAFFEINE, AND CODEINE PHOSPHATE",9,True,False
+NDA020297,cardiovascular,beta-Adrenergic Blocker [EPC],Coreg,CARVEDILOL,0,False,False
+NDA020427,cns,Anti-epileptic Agent [EPC],SABRIL,VIGABATRIN,5,True,False
+NDA020498,oncology,Androgen Receptor Inhibitor [EPC],Bicalutamide,BICALUTAMIDE,15,True,False
+NDA020588,cns,Atypical Antipsychotic [EPC],Risperidone,RISPERIDONE,8,True,False
+NDA020637,oncology,Alkylating Drug [EPC],Gliadel,CARMUSTINE,3,True,False
+NDA020757,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],Avapro,IRBESARTAN,9,True,False
+NDA020758,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],Avalide,IRBESARTAN AND HYDROCHLOROTHIAZIDE,10,True,False
+NDA020789,cns,Anti-epileptic Agent [EPC],Zonegran,ZONISAMIDE,1,False,False
+NDA020818,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],Diovan HCT,VALSARTAN AND HYDROCHLOROTHIAZIDE,1,False,False
+NDA020825,cns,Atypical Antipsychotic [EPC],Geodon,ZIPRASIDONE,11,True,False
+NDA020857,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],COMBIVIR,LAMIVUDINE AND ZIDOVUDINE,0,False,False
+NDA020873,cardiovascular,Direct Thrombin Inhibitor [EPC],bivalirudin,BIVALIRUDIN,5,True,True
+NDA021083,oncology,Kinase Inhibitor [EPC],Sirolimus,SIROLIMUS,11,True,False
+NDA021110,oncology,Kinase Inhibitor [EPC],Sirolimus,SIROLIMUS,11,True,False
+NDA021131,anti_infective,Oxazolidinone Antibacterial [EPC],Zyvox,LINEZOLID,7,True,True
+NDA021132,anti_infective,Oxazolidinone Antibacterial [EPC],Linezolid,LINEZOLID,7,True,False
+NDA021162,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],Micardis HCT,TELMISARTAN AND HYDROCHLOROTHIAZIDE,8,True,False
+NDA021267,anti_infective,Azole Antifungal [EPC],VFEND,VORICONAZOLE,8,True,True
+NDA021283,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],Diovan,VALSARTAN,1,False,False
+NDA021368,other,Phosphodiesterase 5 Inhibitor [EPC],Cialis,TADALAFIL,2,True,True
+NDA021436,cns,Atypical Antipsychotic [EPC],ABILIFY,ARIPIPRAZOLE,20,True,True
+NDA021514,cns,Central Nervous System Stimulant [EPC],Daytrana,METHYLPHENIDATE,0,False,False
+NDA021560,oncology,Kinase Inhibitor [EPC],Zortress,EVEROLIMUS,4,True,False
+NDA021630,anti_infective,Azole Antifungal [EPC],Voriconazole,VORICONAZOLE,8,True,False
+NDA021632,anti_infective,Echinocandin Antifungal [EPC],ERAXIS,ANIDULAFUNGIN,4,True,False
+NDA021636,other,Proton Pump Inhibitor [EPC],ZEGERID,OMEPRAZOLE AND SODIUM BICARBONATE,17,True,True
+NDA021660,oncology,Microtubule Inhibitor [EPC],ABRAXANE,PACLITAXEL,0,False,False
+NDA021687,metabolic_endocrine,HMG-CoA Reductase Inhibitor [EPC],VYTORIN,EZETIMIBE AND SIMVASTATIN,21,True,False
+NDA021735,anti_infective,Azole Antifungal [EPC],Terconazole Vaginal Cream 0.8%,TERCONAZOLE,2,True,False
+NDA021752,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],Truvada,EMTRICITABINE AND TENOFOVIR DISOPROXIL FUMARATE,2,True,False
+NDA021773,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],Byetta,EXENATIDE,5,True,False
+NDA021923,oncology,Kinase Inhibitor [EPC],Nexavar,SORAFENIB,0,False,False
+NDA021990,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],Exforge,AMLODIPINE BESYLATE AND VALSARTAN,0,False,False
+NDA021999,cns,Atypical Antipsychotic [EPC],INVEGA,PALIPERIDONE,4,True,False
+NDA022006,cns,Anti-epileptic Agent [EPC],SABRIL,VIGABATRIN,5,True,False
+NDA022081,cardiovascular,Endothelin Receptor Antagonist [EPC],Letairis,AMBRISENTAN,9,True,False
+NDA022115,cns,Anti-epileptic Agent [EPC],LAMICTAL XR,LAMOTRIGINE,0,False,False
+NDA022141,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],CIMDUO,LAMIVUDINE AND TENOFOVIR DISOPROXIL FUMARATE,0,False,False
+NDA022142,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],SYMFI,"EFAVIRENZ, LAMIVUDINE AND TENOFOVIR DISOPROXIL FUMARATE",6,True,False
+NDA022192,cns,Atypical Antipsychotic [EPC],FANAPT,ILOPERIDONE,4,True,True
+NDA022234,oncology,Microtubule Inhibitor [EPC],Docetaxel,DOCETAXEL ANHYDROUS,0,False,False
+NDA022275,other,Vasopressin V2 Receptor Antagonist [EPC],SAMSCA,TOLVAPTAN,6,True,True
+NDA022287,other,Proton Pump Inhibitor [EPC],Dexlansoprazole delayed release,DEXLANSOPRAZOLE,12,True,True
+NDA022314,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],Exforge HCT,AMLODIPINE VALSARTAN AND HYDROCHLOROTHIAZIDE,1,False,False
+NDA022332,other,Phosphodiesterase 5 Inhibitor [EPC],ADCIRCA,TADALAFIL,2,True,False
+NDA022341,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],Liraglutide,LIRAGLUTIDE,7,True,False
+NDA022404,anti_infective,Azole Antifungal [EPC],Oravig,MICONAZOLE,3,True,False
+NDA022405,oncology,Kinase Inhibitor [EPC],CAPRELSA,VANDETANIB,7,True,False
+NDA022406,cardiovascular,Factor Xa Inhibitor [EPC],Xarelto,RIVAROXABAN,5,True,True
+NDA022433,cardiovascular,P2Y12 Platelet Inhibitor [EPC],BRILINTA,TICAGRELOR,7,True,True
+NDA022485,cardiovascular,Direct Thrombin Inhibitor [EPC],Argatroban,ARGATROBAN,3,True,False
+NDA022522,immunology_inflammation,Phosphodiesterase 4 Inhibitor [EPC],Daliresp,ROFLUMILAST,13,True,True
+NDA022534,oncology,Microtubule Inhibitor [EPC],Docetaxel,DOCETAXEL,0,False,False
+NDA201195,oncology,Microtubule Inhibitor [EPC],DOCETAXEL,DOCETAXEL,0,False,False
+NDA201280,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],Tradjenta,LINAGLIPTIN,6,True,True
+NDA201281,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],Jentadueto,LINAGLIPTIN AND METFORMIN HYDROCHLORIDE,8,True,True
+NDA201292,oncology,Kinase Inhibitor [EPC],Gilotrif,AFATINIB,2,True,True
+NDA202123,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],COMPLERA,"EMTRICITABINE, RILPIVIRINE HYDROCHLORIDE, AND TENOFOVIR DISOPROXIL FUMARATE",0,False,False
+NDA202155,cardiovascular,Factor Xa Inhibitor [EPC],ELIQUIS,APIXABAN,8,True,True
+NDA202317,oncology,Alkylating Drug [EPC],VALCHLOR,MECHLORETHAMINE HYDROCHLORIDE,0,False,False
+NDA202324,oncology,Kinase Inhibitor [EPC],AXITINIB,AXITINIB,9,True,False
+NDA202429,oncology,Kinase Inhibitor [EPC],ZELBORAF,VEMURAFENIB,3,True,False
+NDA202810,cns,Anti-epileptic Agent [EPC],OXTELLAR XR,OXCARBAZEPINE,10,True,False
+NDA203049,cardiovascular,Direct Thrombin Inhibitor [EPC],Argatroban,ARGATROBAN,3,True,False
+NDA203100,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],Stribild,"ELVITEGRAVIR, COBICISTAT, EMTRICITABINE, AND TENOFOVIR DISOPROXIL FUMARATE",0,False,False
+NDA203479,cns,Atypical Antipsychotic [EPC],VERSACLOZ,CLOZAPINE,0,False,False
+NDA203567,anti_infective,Azole Antifungal [EPC],JUBLIA,EFINACONAZOLE,2,True,False
+NDA204150,cns,Serotonin and Norepinephrine Reuptake Inhibitor [EPC],Desvenlafaxine,DESVENLAFAXINE,2,True,False
+NDA204153,anti_infective,Azole Antifungal [EPC],LULICONAZOLE,LULICONAZOLE,0,False,False
+NDA204326,cns,Central Nervous System Stimulant [EPC],Amphetamine Extended-Release,AMPHETAMINE EXTENDED-RELEASE,3,True,True
+NDA204370,cns,Atypical Antipsychotic [EPC],Vraylar,CARIPRAZINE,17,True,False
+NDA204410,cardiovascular,Endothelin Receptor Antagonist [EPC],OPSUMIT,MACITENTAN,0,False,False
+NDA204441,other,Vasopressin V2 Receptor Antagonist [EPC],Jynarque; JYNARQUE,TOLVAPTAN,5,True,False
+NDA204569,cns,Orexin Receptor Antagonist [EPC],BELSOMRA,SUVOREXANT,5,True,True
+NDA204629,metabolic_endocrine,Sodium-Glucose Cotransporter 2 Inhibitor [EPC],Jardiance,EMPAGLIFLOZIN,12,True,False
+NDA204819,cardiovascular,Soluble Guanylate Cyclase Stimulator [EPC],Adempas,RIOCIGUAT,0,False,False
+NDA204958,cardiovascular,P2Y12 Platelet Inhibitor [EPC],KENGREAL,CANGRELOR,2,True,False
+NDA205422,cns,Atypical Antipsychotic [EPC],Rexulti,BREXPIPRAZOLE,6,True,True
+NDA205489,cns,Central Nervous System Stimulant [EPC],Methylphenidate Extended-Release,METHYLPHENIDATE EXTENDED-RELEASE,2,True,True
+NDA205834,anti_infective,Hepatitis C Virus NS5A Inhibitor [EPC],Ledipasvir and Sofosbuvir,LEDIPASVIR AND SOFOSBUVIR,4,True,True
+NDA205858,oncology,Kinase Inhibitor [EPC],Zydelig,IDELALISIB,1,False,False
+NDA206073,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],Glyxambi,EMPAGLIFLOZIN AND LINAGLIPTIN,19,True,True
+NDA206111,metabolic_endocrine,Sodium-Glucose Cotransporter 2 Inhibitor [EPC],Synjardy,EMPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,14,True,False
+NDA206321,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],Saxenda,LIRAGLUTIDE,7,True,False
+NDA206473,anti_infective,Oxazolidinone Antibacterial [EPC],Linezolid,LINEZOLID,7,True,False
+NDA206947,oncology,Kinase Inhibitor [EPC],Lenvima,LENVATINIB,3,True,False
+NDA206995,oncology,Kinase Inhibitor [EPC],IRESSA,GEFITINIB,1,False,False
+NDA207103,oncology,Kinase Inhibitor [EPC],Ibrance,PALBOCICLIB,10,True,True
+NDA207561,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],Genvoya,"ELVITEGRAVIR, COBICISTAT, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE",0,False,False
+NDA207620,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],ENTRESTO,SACUBITRIL AND VALSARTAN,7,True,False
+NDA207695,immunology_inflammation,Phosphodiesterase 4 Inhibitor [EPC],Eucrisa,CRISABOROLE,7,True,True
+NDA207924,immunology_inflammation,Janus Kinase Inhibitor [EPC],Olumiant,BARICITINIB,16,True,True
+NDA207953,oncology,Alkylating Drug [EPC],YONDELIS,TRABECTEDIN,0,False,False
+NDA207997,oncology,Kinase Inhibitor [EPC],RYDAPT,RYDAPT,8,True,False
+NDA208026,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],Jentadueto XR,LINAGLIPTIN AND METFORMIN HYDROCHLORIDE,8,True,False
+NDA208065,oncology,Kinase Inhibitor [EPC],TAGRISSO,OSIMERTINIB,8,True,False
+NDA208215,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],DESCOVY,EMTRICITABINE AND TENOFOVIR ALAFENAMIDE,0,False,False
+NDA208261,anti_infective,Hepatitis C Virus NS5A Inhibitor [EPC],ZEPATIER,ELBASVIR AND GRAZOPREVIR,0,False,False
+NDA208264,oncology,Alkylating Drug [EPC],TEPADINA,THIOTEPA,10,True,True
+NDA208341,anti_infective,Hepatitis C Virus NS5A Inhibitor [EPC],Sofosbuvir and Velpatasvir,VELPATASVIR AND SOFOSBUVIR,2,True,False
+NDA208351,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],ODEFSEY,"EMTRICITABINE, RILPIVIRINE HYDROCHLORIDE, AND TENOFOVIR ALAFENAMIDE",0,False,False
+NDA208379,metabolic_endocrine,HMG-CoA Reductase Inhibitor [EPC],ZYPITAMAG,PITAVASTATIN MAGNESIUM,5,True,False
+NDA208558,oncology,Poly(ADP-Ribose) Polymerase Inhibitor [EPC],Lynparza,OLAPARIB,3,True,False
+NDA208562,anti_infective,Azole Antifungal [EPC],Voriconazole,VORICONAZOLE,8,True,False
+NDA208658,metabolic_endocrine,Sodium-Glucose Cotransporter 2 Inhibitor [EPC],Synjardy XR,"EMPAGLIFLOZIN, METFORMIN HYDROCHLORIDE",14,True,False
+NDA208712,oncology,Kinase Inhibitor [EPC],Vonjo,PACRITINIB,4,True,False
+NDA208716,oncology,Kinase Inhibitor [EPC],Verzenio,ABEMACICLIB,11,True,True
+NDA208772,oncology,Kinase Inhibitor [EPC],Alunbrig,BRIGATINIB,2,True,False
+NDA208901,anti_infective,Azole Antifungal [EPC],Tolsura,ITRACONAZOLE,14,True,False
+NDA209139,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],PREXXARTAN,PREXXARTAN,1,False,False
+NDA209195,anti_infective,Hepatitis C Virus NS5A Inhibitor [EPC],Vosevi,"SOFOSBUVIR, VELPATASVIR, AND VOXILAPREVIR",2,True,False
+NDA209500,cns,Atypical Antipsychotic [EPC],CAPLYTA,LUMATEPERONE,8,True,False
+NDA209552,cardiovascular,Direct Thrombin Inhibitor [EPC],Argatroban,ARGATROBAN,3,True,False
+NDA209637,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],Ozempic,SEMAGLUTIDE,10,True,False
+NDA209884,immunology_inflammation,Sphingosine 1-phosphate Receptor Modulator [EPC],MAYZENT,SIPONIMOD,1,False,False
+NDA210251,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],Biktarvy,"BICTEGRAVIR SODIUM, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE FUMARATE",2,True,True
+NDA210259,oncology,Kinase Inhibitor [EPC],CALQUENCE,ACALABRUTINIB,3,True,False
+NDA210455,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],Symtuza,"DARUNAVIR, COBICISTAT, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE",0,False,False
+NDA210807,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],DELSTRIGO,"DORAVIRINE, LAMIVUDINE, AND TENOFOVIR DISOPROXIL FUMARATE",0,False,False
+NDA210868,oncology,Kinase Inhibitor [EPC],Lorbrena,LORLATINIB,6,True,False
+NDA211215,cardiovascular,Direct Thrombin Inhibitor [EPC],Bivalirudin,BIVALIRUDIN,3,True,False
+NDA211225,oncology,Kinase Inhibitor [EPC],ZYKADIA,CERITINIB,2,True,False
+NDA211566,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],Sitagliptin,SITAGLIPTIN,2,True,False
+NDA211765,cns,Calcitonin Gene-related Peptide Receptor Antagonist [EPC],UBRELVY,UBROGEPANT,2,True,False
+NDA211875,oncology,Microtubule Inhibitor [EPC],PACLITAXEL PROTEIN BOUND PARTICLES ALBUMIN BOUND,PACLITAXEL,0,False,False
+NDA211994,anti_infective,Human Immunodeficiency Virus Nucleoside Analog Reverse Transcriptase Inhibitor [EPC],Dovato,DOLUTEGRAVIR SODIUM AND LAMIVUDINE,0,False,False
+NDA212018,oncology,Kinase Inhibitor [EPC],BALVERSA,ERDAFITINIB,0,False,False
+NDA212028,cns,Orexin Receptor Antagonist [EPC],DAYVIGO,LEMBOREXANT,5,True,False
+NDA212035,cardiovascular,Direct Thrombin Inhibitor [EPC],ARGATROBAN,ARGATROBAN,3,True,False
+NDA212268,cns,Atypical Antipsychotic [EPC],SECUADO,ASENAPINE,3,True,True
+NDA212436,oncology,Kinase Inhibitor [EPC],Ibrance,PALBOCICLIB,10,True,False
+NDA212501,oncology,Alkylating Drug [EPC],CYCLOPHOSPHAMIDE,CYCLOPHOSPHAMIDE,0,False,False
+NDA212608,oncology,Kinase Inhibitor [EPC],Ayvakit,AVAPRITINIB,7,True,True
+NDA212614,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],Trijardy XR,"EMPAGLIFLOZIN, LINAGLIPTIN, METFORMIN HYDROCHLORIDE",20,True,False
+NDA213006,other,beta3-Adrenergic Agonist [EPC],GEMTESA,VIBEGRON,8,True,True
+NDA213051,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],OZEMPIC; RYBELSUS,ORAL SEMAGLUTIDE,10,True,False
+NDA213189,oncology,Microtubule Inhibitor [EPC],Klisyri,TIRBANIBULIN,6,True,False
+NDA213312,oncology,Kinase Inhibitor [EPC],FYARRO,SIROLIMUS,0,False,False
+NDA213378,cns,Atypical Antipsychotic [EPC],LYBALVI,OLANZAPINE AND SAMIDORPHAN L-MALATE,29,True,False
+NDA213411,oncology,Kinase Inhibitor [EPC],TUKYSA,TUCATINIB,5,True,True
+NDA213433,oncology,Androgen Receptor Inhibitor [EPC],Winlevi,CLASCOTERONE,2,True,False
+NDA213478,oncology,Kinase Inhibitor [EPC],HYFTOR,SIROLIMUS,0,False,False
+NDA213498,immunology_inflammation,Sphingosine 1-phosphate Receptor Modulator [EPC],PONVORY,PONESIMOD,1,False,False
+NDA213586,cns,Atypical Antipsychotic [EPC],UZEDY,RISPERIDONE,8,True,False
+NDA213702,oncology,Alkylating Drug [EPC],ZEPZELCA,LURBINECTEDIN,0,False,False
+NDA213736,oncology,Kinase Inhibitor [EPC],PEMAZYRE,PEMIGATINIB,1,False,False
+NDA213871,immunology_inflammation,Janus Kinase Inhibitor [EPC],CIBINQO,ABROCITINIB,4,True,False
+NDA213973,oncology,Kinase Inhibitor [EPC],QINLOCK,RIPRETINIB,2,True,False
+NDA214273,cns,Anti-epileptic Agent [EPC],ZONISADE,ZONISAMIDE,2,True,False
+NDA214373,metabolic_endocrine,Sodium-Glucose Cotransporter 2 Inhibitor [EPC],Bexagliflozin,BEXAGLIFLOZIN,5,True,False
+NDA214377,cardiovascular,Soluble Guanylate Cyclase Stimulator [EPC],VERQUVO,VERICIGUAT,2,True,False
+NDA214801,oncology,Kinase Inhibitor [EPC],LYTGOBI,FUTIBATINIB,1,False,False
+NDA214985,cns,Orexin Receptor Antagonist [EPC],QUVIVIQ,DARIDOREXANT,3,True,False
+NDA215014,other,Complement Inhibitor [EPC],Empaveli,PEGCETACOPLAN,2,True,True
+NDA215206,cns,Calcitonin Gene-related Peptide Receptor Antagonist [EPC],Qulipta,ATOGEPANT,0,False,False
+NDA215256,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],WEGOVY,SEMAGLUTIDE,10,True,False
+NDA215401,cns,Central Nervous System Stimulant [EPC],XELSTRYM,DEXTROAMPHETAMINE,0,False,False
+NDA215866,metabolic_endocrine,GLP-1 Receptor Agonist [EPC],MOUNJARO,TIRZEPATIDE,6,True,False
+NDA215888,anti_infective,Azole Antifungal [EPC],VIVJOA,OTESECONAZOLE,5,True,True
+NDA215985,immunology_inflammation,Phosphodiesterase 4 Inhibitor [EPC],ZORYVE,ROFLUMILAST,13,True,False
+NDA216059,oncology,Kinase Inhibitor [EPC],JAYPIRCA,PIRTOBRUTINIB,1,False,False
+NDA216203,metabolic_endocrine,Sodium-Glucose Cotransporter 2 Inhibitor [EPC],INPEFA,SOTAGLIFLOZIN,6,True,False
+NDA216338,oncology,Microtubule Inhibitor [EPC],Paclitaxel,PACLITAXEL,0,False,False
+NDA216387,oncology,Kinase Inhibitor [EPC],CALQUENCE,ACALABRUTINIB,3,True,False
+NDA216403,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],FILSPARI,SPARSENTAN,6,True,True
+NDA216655,cns,Atypical Antipsychotic [EPC],OPIPZA,ARIPIPRAZOLE,17,True,False
+NDA216743,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],Sitagliptin and metformin hydrochloride,SITAGLIPTIN AND METFORMIN HYDROCHLORIDE,2,True,False
+NDA216778,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],ZITUVIMET XR,SITAGLIPTIN AND METFORMIN HYDROCHLORIDE,2,True,False
+NDA217006,cns,Atypical Antipsychotic [EPC],Abilify Asimtufii,ARIPIPRAZOLE,18,True,False
+NDA217171,other,Complement Inhibitor [EPC],Syfovre,PEGCETACOPLAN,1,False,False
+NDA217242,immunology_inflammation,Phosphodiesterase 4 Inhibitor [EPC],ZORYVE,ROFLUMILAST,13,True,False
+NDA217379,oncology,Kinase Inhibitor [EPC],CAVHANZA,NILOTINIB,6,True,False
+NDA217389,immunology_inflammation,Phosphodiesterase 4 Inhibitor [EPC],Ohtuvayre,ENSIFENTRINE,9,True,False
+NDA217417,anti_infective,Echinocandin Antifungal [EPC],REZZAYO,REZAFUNGIN,13,True,True
+NDA217628,anti_infective,Azole Antifungal [EPC],CLOTIC (clotrimazole) otic solution,CLOTRIMAZOLE,0,False,False
+NDA217684,cns,Anti-epileptic Agent [EPC],VIGAFYDE,VIGABATRIN,3,True,False
+NDA217686,cardiovascular,Endothelin Receptor Antagonist [EPC],TRYVIO,APROCITENTAN,10,True,False
+NDA218213,oncology,Kinase Inhibitor [EPC],Augtyro,REPOTRECTINIB,1,False,False
+NDA218436,oncology,Kinase Inhibitor [EPC],RHAPSIDO,REMIBRUTINIB,2,True,True
+NDA218490,cardiovascular,Endothelin Receptor Antagonist [EPC],OPSYNVI,MACITENTAN AND TADALAFIL,2,True,True
+NDA218711,oncology,Microtubule Inhibitor [EPC],BEIZRAY,DOCETAXEL,0,False,False
+NDA218879,cns,Anti-epileptic Agent [EPC],SUBVENITE,LAMOTRIGINE,0,False,False
+NDA218922,oncology,Kinase Inhibitor [EPC],Nilotinib,NILOTINIB,6,True,False
+NDA219042,oncology,Kinase Inhibitor [EPC],HERNEXEOS,ZONGERTINIB,5,True,False
+NDA219122,metabolic_endocrine,Dipeptidyl Peptidase 4 Inhibitor [EPC],BRYNOVIN,SITAGLIPTIN HYDROCHLORIDE ORAL,2,True,False
+NDA219155,immunology_inflammation,Janus Kinase Inhibitor [EPC],Anzupgo,DELGOCITINIB,8,True,True
+NDA219249,oncology,Kinase Inhibitor [EPC],Itovebi,INAVOLISIB,10,True,False
+NDA219293,oncology,Kinase Inhibitor [EPC],DANZITEN,NILOTINIB,6,True,False
+NDA219304,oncology,Kinase Inhibitor [EPC],ROMVIMZA,VIMSELTINIB,14,True,False
+NDA219423,cardiovascular,Angiotensin 2 Receptor Blocker [EPC],WIDAPLIK,"TELMISARTAN, AMLODIPINE AND INDAPAMIDE",7,True,True
+NDA219474,immunology_inflammation,Phosphodiesterase 4 Inhibitor [EPC],ADQUEY,DIFAMILAST,4,True,False
+NDA219685,oncology,Kinase Inhibitor [EPC],WAYRILZ,RILZABRUTINIB,4,True,False
+NDA219908,oncology,Kinase Inhibitor [EPC],REVTORPYK,GEDATOLISIB,0,False,False
+NDA220837,oncology,Alkylating Drug [EPC],EVDI,TRABECTEDIN,0,False,False
+NDA221109,cns,Anti-epileptic Agent [EPC],LAMLIQUE,LAMOTRIGINE,0,False,False

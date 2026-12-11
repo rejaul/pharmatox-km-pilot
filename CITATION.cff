@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite it as below."
+title: "pharmtox-km-copilot: audit-verified retrieval-augmented extraction of nonclinical toxicology findings"
+type: software
+authors:
+  - family-names: Karim
+    given-names: Rejaul
+    affiliation: Independent Researcher
+    email: karimrej@msu.edu
+version: 0.2.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/rejaul/pharmtox-km-copilot"
+keywords:
+  - regulatory science
+  - nonclinical toxicology
+  - retrieval-augmented generation
+  - hallucination detection
+  - FDA drug labeling

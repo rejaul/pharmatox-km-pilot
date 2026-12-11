@@ -1,0 +1,20 @@
+Title: Type B Pre-NDA Meeting - SYNTHETIC EXAMPLE
+Date: March 4, 2025
+Attendees: Jane Doe (FDA Pharm/Tox), John Roe; Alex Kim
+Sponsor Attendees:
+- Pat Lee
+- Sam Chu
+
+Discussion:
+The division agreed that the 26-week monkey study is adequate to support filing.
+Dr. Smith noted hepatic findings.
+
+Decisions:
+- No additional carcinogenicity study is required.
+
+Action Items:
+- Sponsor to submit the TK bridging report by 2025-04-15 (Owner: Pat Lee)
+- @jdoe circulate the draft minutes due 03/20/2025
+Action: Alex Kim will confirm exposure margins by the next meeting
+Decision: Labeling Section 13 to reference the rat NOAEL.
+Kim to revise the label language by April 30, 2025.

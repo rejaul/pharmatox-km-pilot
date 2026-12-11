@@ -1,0 +1,40 @@
+[
+  {
+    "application_number": "NDA215866",
+    "brand_name": "MOUNJARO",
+    "doc_type": "Pharmacology Review",
+    "source_page": 42,
+    "source_text": "In the 26-week repeat-dose subcutaneous toxicity study in cynomolgus monkeys (Study TOX-2020-014), the NOAEL was determined to be 0.5 mg/kg twice weekly, providing an AUC exposure margin of 2.1x relative to the maximum recommended human dose (MRHD). Target organ findings at 1.5 mg/kg included thyroid C-cell hyperplasia.",
+    "gold_finding": {
+      "study_id": "TOX-2020-014",
+      "species": "cynomolgus monkey",
+      "route": "subcutaneous",
+      "duration_weeks": 26,
+      "noael_value": 0.5,
+      "noael_unit": "mg/kg",
+      "exposure_margin": 2.1,
+      "target_organs": [
+        "thyroid C-cell hyperplasia"
+      ]
+    }
+  },
+  {
+    "application_number": "NDA214518",
+    "brand_name": "SAMPLEKINASE",
+    "doc_type": "Nonclinical Review",
+    "source_page": 19,
+    "source_text": "In the 28-day oral gavage study in Sprague-Dawley rats (Study SR-19-882), centrilobular hepatocellular necrosis occurred at 100 mg/kg/day. The NOAEL was established at 30 mg/kg/day (exposure margin 1.4x MRHD based on Cmax).",
+    "gold_finding": {
+      "study_id": "SR-19-882",
+      "species": "Sprague-Dawley rat",
+      "route": "oral gavage",
+      "duration_weeks": 4,
+      "noael_value": 30.0,
+      "noael_unit": "mg/kg/day",
+      "exposure_margin": 1.4,
+      "target_organs": [
+        "liver (centrilobular hepatocellular necrosis)"
+      ]
+    }
+  }
+]

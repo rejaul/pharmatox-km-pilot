@@ -1,0 +1,11 @@
+field,n,agree,agreement_rate
+finding_valid,70,67,0.957
+species,67,66,0.985
+route,67,49,0.731
+duration,67,57,0.851
+dose_value,67,63,0.94
+dose_unit,67,65,0.97
+dose_role,67,58,0.866
+exposure_margin,67,66,0.985
+exposure_basis,67,56,0.836
+target_organs,67,51,0.761
